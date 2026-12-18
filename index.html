@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ember &amp; Oak — Wood-Fired Kitchen</title>
+  <meta name="description" content="Ember & Oak is a wood-fired neighbourhood kitchen cooking seasonal produce over live oak embers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="#top" class="brand">Ember <span>&amp;</span> Oak</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#story">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a href="#reserve" class="btn btn-small">Reserve a table</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="embers" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Wood-fired kitchen · Est. 2019</p>
+        <h1 class="reveal">Cooked slowly,<br /><em>over live fire.</em></h1>
+        <p class="lede reveal">Seasonal produce, heritage meats and day-boat fish, cooked over embers of seasoned English oak. Twelve tables, one hearth, no shortcuts.</p>
+        <div class="hero-cta reveal">
+          <a href="#reserve" class="btn">Book a table</a>
+          <a href="#menu" class="link-arrow">See tonight's menu <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div><span>Tue – Sat</span>5:30pm – late</div>
+        <div><span>Sunday</span>Long lunch, 12 – 4pm</div>
+        <div><span>Find us</span>14 Cooper's Yard</div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="story-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 400 500" class="hearth">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="78%" r="60%">
+              <stop offset="0%" stop-color="#ffb366" />
+              <stop offset="35%" stop-color="#d9622b" />
+              <stop offset="100%" stop-color="#1b1410" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="brick" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="#3a2a20" />
+              <stop offset="100%" stop-color="#231912" />
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#brick)" />
+          <g stroke="#1a120d" stroke-width="2" opacity=".55">
+            <path d="M0 60h400M0 120h400M0 180h400M0 240h400M0 300h400M0 360h400M0 420h400" />
+            <path d="M80 0v60M200 0v60M320 0v60M140 60v60M260 60v60M80 120v60M200 120v60M320 120v60M140 180v60M260 180v60" />
+          </g>
+          <path d="M60 500V280a140 140 0 0 1 280 0v220z" fill="#0d0907" />
+          <ellipse cx="200" cy="440" rx="190" ry="120" fill="url(#glow)" class="flicker" />
+          <g fill="#5a3b26">
+            <rect x="110" y="440" width="180" height="22" rx="11" transform="rotate(-8 200 451)" />
+            <rect x="120" y="452" width="170" height="20" rx="10" transform="rotate(7 200 462)" />
+          </g>
+          <g class="flames">
+            <path d="M200 445c-30-30-10-70 0-95 8 30 40 45 22 80-6 10-14 14-22 15z" fill="#ffcf7a" />
+            <path d="M170 450c-20-20-8-45 0-60 6 22 26 30 14 52-4 6-9 8-14 8z" fill="#ff9b4a" />
+            <path d="M235 452c-16-18-6-40 0-52 5 18 22 26 12 44-3 5-8 7-12 8z" fill="#ff9b4a" />
+          </g>
+        </svg>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow reveal">Our story</p>
+        <h2 class="reveal">A kitchen built around a single fire.</h2>
+        <p class="reveal">There are no gas burners at Ember &amp; Oak. Everything we cook passes over, under or beside the hearth: vegetables roasted in the ashes, bread baked in its falling heat, meat hung above it for hours.</p>
+        <p class="reveal">We buy from a dozen farms within sixty miles and write the menu each afternoon, once we know what has arrived. It's an old way of cooking that asks for patience, and we think you can taste it.</p>
+        <div class="stats reveal">
+          <div><strong>60</strong><span>miles to our furthest farm</span></div>
+          <div><strong>14h</strong><span>for our slow-cooked lamb</span></div>
+          <div><strong>0</strong><span>gas burners</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+      <div class="section-head">
+        <p class="eyebrow reveal">Tonight</p>
+        <h2 class="reveal">The menu</h2>
+        <p class="muted reveal">Changes daily. Please tell us about any allergies when you book.</p>
+      </div>
+      <div class="tabs reveal" role="tablist">
+        <button class="tab active" data-tab="small" role="tab">To start</button>
+        <button class="tab" data-tab="fire" role="tab">From the fire</button>
+        <button class="tab" data-tab="sweet" role="tab">Something sweet</button>
+      </div>
+      <div class="menu-panels">
+        <ul class="menu-list active" data-panel="small">
+          <li><div><h3>Ember-baked sourdough</h3><p>Cultured butter, smoked sea salt</p></div><span>6</span></li>
+          <li><div><h3>Charred leeks</h3><p>Hazelnut romesco, aged sheep's cheese</p></div><span>11</span></li>
+          <li><div><h3>Cured sea bream</h3><p>Blood orange, fennel, burnt chilli oil</p></div><span>14</span></li>
+          <li><div><h3>Ash-roasted beetroot</h3><p>Smoked yoghurt, dill, rye crumb</p></div><span>10</span></li>
+          <li><div><h3>Grilled flatbread</h3><p>Whipped cod's roe, pickled shallot</p></div><span>9</span></li>
+        </ul>
+        <ul class="menu-list" data-panel="fire">
+          <li><div><h3>Fourteen-hour lamb shoulder</h3><p>Salsa verde, embered onions · for two</p></div><span>58</span></li>
+          <li><div><h3>Whole turbot</h3><p>Brown butter, capers, grilled lemon</p></div><span>42</span></li>
+          <li><div><h3>Dry-aged sirloin</h3><p>45 days, bone marrow, watercress</p></div><span>38</span></li>
+          <li><div><h3>Hispi cabbage</h3><p>Miso butter, crispy shallots, chive</p></div><span>19</span></li>
+          <li><div><h3>Half chicken</h3><p>Brined, wood-roasted, charred corn</p></div><span>26</span></li>
+        </ul>
+        <ul class="menu-list" data-panel="sweet">
+          <li><div><h3>Burnt Basque cheesecake</h3><p>Poached rhubarb</p></div><span>10</span></li>
+          <li><div><h3>Embered pear</h3><p>Brown-butter ice cream, oat crumble</p></div><span>9</span></li>
+          <li><div><h3>Smoked chocolate pot</h3><p>Sea salt, crème fraîche</p></div><span>9</span></li>
+          <li><div><h3>Farmhouse cheeses</h3><p>Oatcakes, quince, honeycomb</p></div><span>14</span></li>
+        </ul>
+      </div>
+      <div class="tasting reveal">
+        <div>
+          <h3>The Hearth menu</h3>
+          <p>Seven courses chosen by the kitchen, for the whole table.</p>
+        </div>
+        <div class="tasting-price"><strong>75</strong><span>per guest · wine pairing 45</span></div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote">
+      <blockquote class="reveal">
+        “The most honest cooking in the city. You can smell the oak smoke from the end of the street, and once you've tasted the lamb you'll follow it every time.”
+        <cite>— The Evening Table, Restaurant of the Year 2025</cite>
+      </blockquote>
+    </section>
+
+    <!-- VISIT + RESERVE -->
+    <section class="visit" id="visit">
+      <div class="visit-info">
+        <p class="eyebrow reveal">Visit</p>
+        <h2 class="reveal">Find the smoke.</h2>
+        <dl class="reveal">
+          <div><dt>Address</dt><dd>14 Cooper's Yard<br />Old Market Quarter</dd></div>
+          <div><dt>Dinner</dt><dd>Tuesday – Saturday<br />5:30pm until late</dd></div>
+          <div><dt>Lunch</dt><dd>Sunday<br />12pm – 4pm</dd></div>
+          <div><dt>Contact</dt><dd>hello@emberandoak.example<br />020 7946 0321</dd></div>
+        </dl>
+        <p class="muted reveal">Private hire of the whole room for up to 36 guests is available Sunday evenings and Mondays.</p>
+      </div>
+
+      <form class="reserve reveal" id="reserve" novalidate>
+        <h3>Reserve a table</h3>
+        <p class="muted">We hold a few tables each night for walk-ins.</p>
+        <div class="field-row">
+          <label>Date<input type="date" name="date" required /></label>
+          <label>Guests
+            <select name="guests" required>
+              <option value="">Select</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7–12 (group)</option>
+            </select>
+          </label>
+        </div>
+        <label>Time
+          <div class="times">
+            <input type="radio" name="time" id="t1" value="17:30" /><label for="t1">5:30</label>
+            <input type="radio" name="time" id="t2" value="18:15" /><label for="t2">6:15</label>
+            <input type="radio" name="time" id="t3" value="19:00" checked /><label for="t3">7:00</label>
+            <input type="radio" name="time" id="t4" value="19:45" /><label for="t4">7:45</label>
+            <input type="radio" name="time" id="t5" value="20:30" /><label for="t5">8:30</label>
+            <input type="radio" name="time" id="t6" value="21:15" /><label for="t6">9:15</label>
+          </div>
+        </label>
+        <label>Name<input type="text" name="name" placeholder="Your full name" required /></label>
+        <label>Email<input type="email" name="email" placeholder="you@example.com" required /></label>
+        <label>Notes<textarea name="notes" rows="2" placeholder="Allergies, occasions, accessibility…"></textarea></label>
+        <button type="submit" class="btn btn-block">Request booking</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">Ember <span>&amp;</span> Oak</div>
+    <p>Wood-fired kitchen · 14 Cooper's Yard</p>
+    <div class="socials"><a href="#">Instagram</a><a href="#">Newsletter</a><a href="#">Gift cards</a></div>
+    <small>© <span id="year"></span> Ember &amp; Oak. A demonstration website.</small>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
